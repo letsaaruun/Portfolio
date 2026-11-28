@@ -27,9 +27,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html {
   -webkit-text-size-adjust: 100%;
-  scroll-snap-type: y mandatory;
   scroll-padding-top: 48px; /* Höhe der sticky Navigation */
-  overscroll-behavior-y: none;
 }
 body {
   font-family: var(--font);
@@ -130,15 +128,12 @@ a { color: inherit; text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .card, .card:hover { transition: none; transform: none; }
-  html { scroll-snap-type: none; }
 }
 
 /* Slides */
 .slide {
   min-height: calc(100vh - 48px);
   min-height: calc(100dvh - 48px); /* 48px = Navigation */
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
   display: flex;
   flex-direction: column;
   align-items: center;
