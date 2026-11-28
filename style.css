@@ -85,7 +85,8 @@ a { color: inherit; text-decoration: none; }
 .link { margin-top: 24px; color: var(--accent); font-size: 17px; }
 .card:hover .link { text-decoration: underline; }
 .card-visual { background: linear-gradient(135deg, #e8efe6, #cfdccb); display: grid; place-items: center; }
-.card-visual svg { width: 62%; height: auto; }
+.card-visual { position: relative; }
+.card-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
 /* Galerie (Unterseite) */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
@@ -96,14 +97,26 @@ a { color: inherit; text-decoration: none; }
 .tile-body h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
 .tile-body p { margin-top: 4px; font-size: 15px; color: var(--text-2); }
 
+/* Beitrag */
+.article { max-width: 680px; margin: 0 auto; padding: 0 22px 72px; }
+.article-meta { font-size: 14px; color: var(--text-2); }
+.article h2 { margin-top: 4px; font-size: clamp(28px, 4vw, 40px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.article h3 { margin-top: 40px; font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+.article p { margin-top: 16px; font-size: 19px; line-height: 1.55; }
+.article .lead { font-size: 24px; line-height: 1.35; color: var(--text-2); font-weight: 500; }
+.article figure { margin: 32px 0; }
+.article figure img { width: 100%; border-radius: 18px; display: block; }
+.article figcaption { margin-top: 10px; font-size: 14px; color: var(--text-2); text-align: center; }
+.article blockquote { margin: 32px 0; padding-left: 20px; border-left: 3px solid var(--line); font-size: 22px; color: var(--text-2); }
+
 /* Footer */
 .footer { border-top: 1px solid var(--line); padding: 24px 22px; text-align: center; font-size: 12px; color: var(--text-2); }
 
 /* Einblenden: einmal beim Laden der Seite */
-.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.8s ease, transform 0.8s ease; }
-.reveal.in { opacity: 1; transform: none; }
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
   .card, .card:hover { transition: none; transform: none; }
   html { scroll-behavior: auto; }
 }
