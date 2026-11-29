@@ -6,37 +6,37 @@ description: [Kurze Beschreibung von Projekt 2]
 ---
 
 <section class="hero">
-  <h1 class="reveal">[Titel von Projekt 2]</h1>
-  <p class="reveal">[Kurzer Einführungstext]</p>
+  <h1 class="reveal">Titel</h1>
+  <p class="reveal">Einführungstext</p>
 </section>
 
 <article class="article reveal">
-  <p class="article-meta">[Datum des Beitrags]</p>
+  <p class="article-meta">Datum</p>
 
-## [Titel des Beitrags]
+## Titel des Beitrag
 
-<p class="lead">[Kurze Einleitung]</p>
+<p class="lead">Kurze Einleitung</p>
 
-[Erster Absatz.]
+Erster Absatz
 
-### [Zwischenüberschrift]
+### Zwischenüberschrift
 
-[Weiterer Absatz.]
+Weiterer Absatz.
 
 <figure>
   <img src="{{ '/assets/images/[bilddatei.jpg]' | relative_url }}" alt="[Bildbeschreibung]">
   <figcaption>[Bildunterschrift]</figcaption>
 </figure>
 
-> [Zitat oder hervorgehobener Gedanke]
+> Zitat oder hervorgehobener Gedanke
 
-[Schlussabsatz.]
+Schlussabsatz.
 
 </article>
 
 <section class="section">
   <div class="section-head">
-    <h2>[Überschrift der Galerie]</h2>
+    <h2>Galerie</h2>
   </div>
 
   <div class="grid">
