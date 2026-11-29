@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>{{ page.title }} – Meine Projekte</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="{{ '/' | relative_url }}">Meine Projekte</a>
+
+      <button class="nav-toggle" aria-label="Menü" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="{{ '/' | relative_url }}">Start</a></li>
+        <li><a href="{{ '/projects/Pflanzentöpfe/' | relative_url }}">Pflanzentöpfe</a></li>
+        <li><a href="{{ '/projects/projekt2/' | relative_url }}">Projekt 2</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <article class="article reveal">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="footer">© 2026 Meine Projekte</footer>
+
+  <script src="{{ '/assets/js/script.js' | relative_url }}"></script>
+</body>
+</html>
