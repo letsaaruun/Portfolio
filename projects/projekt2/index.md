@@ -56,12 +56,5 @@ Schlussabsatz.
       </div>
     </article>
 
-    <article class="tile reveal">
-      <div class="tile-img">[Bild oder Platzhalter]</div>
-      <div class="tile-body">
-        <h3>[Titel der Idee 3]</h3>
-        <p>[Kurze Beschreibung]</p>
-      </div>
-    </article>
   </div>
 </section>
