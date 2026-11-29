@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: projekt
 title: "Projekt 2"
 permalink: /projects/projekt2/
 ---
