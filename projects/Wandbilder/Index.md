@@ -1,7 +1,7 @@
 ---
 layout: projekt
 title: Projekt 2
-permalink: /projects/projekt2/
+permalink: /projects/Wandbilder/
 description: [Kurze Beschreibung von Projekt 2]
 ---
 
