@@ -1,6 +1,6 @@
 ---
 layout: projekt
-title: Projekt 2
+title: Wandbilder
 permalink: /projects/Wandbilder/
 description: [Kurze Beschreibung von Projekt 2]
 ---
